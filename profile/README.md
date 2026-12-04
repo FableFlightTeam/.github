@@ -12,8 +12,6 @@
   <a href="https://github.com/FableFlightTeam?tab=followers"><img src="https://img.shields.io/github/followers/FableFlightTeam?style=for-the-badge&label=Followers&color=FFC21A&labelColor=0B0D12" alt="Followers"></a>
 </p>
 
-<br>
-
 ## ✈️ About
 
 **FableFlight** is a small, independent team. We build software we want to use ourselves, and we keep it open so anyone can read it, learn from it and improve it.
@@ -21,8 +19,6 @@
 - **Craft over volume.** Fewer projects, finished properly.
 - **Open by default.** Code, issues and roadmaps are public.
 - **Built for players and users,** not just developers.
-
-<br>
 
 ## 🤝 Get involved
 
@@ -33,8 +29,6 @@ Contributions of every size are welcome: bug reports, ideas, docs, code.
 3. **Open a pull request.** Keep it focused, describe the *why*, and link the issue it closes.
 
 Please be kind and constructive. Everyone here is building in their spare time.
-
-<br>
 
 ## 🍿 Fun facts
 
