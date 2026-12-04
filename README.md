@@ -1,2 +1,2 @@
-# FableFlightTeam
-The github profile is a WIP, please stay tuned. The org is being set up at this point. 
+# .github for Org!
+This is our repo for the About Us you see on the main page.
